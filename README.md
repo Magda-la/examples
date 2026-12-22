@@ -1,3 +1,5 @@
+![Magdala Labs | Developer examples](docs/assets/inclination.png)
+
 # Magdala Labs | Developer examples
 
 Run the two examples independently on macOS or Linux. Each uses synthetic data. Neither needs a model or a cloud account. Start in a clean directory with `git clone https://github.com/Magda-la/examples.git` and run each block from its parent directory.
